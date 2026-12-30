@@ -1,6 +1,6 @@
 # philjay.cc
 
-> The website of Philipp Jahoda (PhilJay), an app developer from Linz, Austria. It presents MPAndroidChart, the open source chart library for Android, and his apps Sightline (macOS), Burnd (iPhone), Crazy Elephant (iPhone and iPad) and Expense Admin (iPhone). Every page is available in English, the home page and the MPAndroidChart page also in German under /de/.
+> The website of Philipp Jahoda (PhilJay), an app developer from Linz, Austria. It presents MPAndroidChart, the open source chart library for Android, and his apps Sightline (macOS), Burnd (iPhone), Crazy Elephant (iPhone and iPad) and Expense Admin (iPhone), as well as Beyond Light, a space channel on YouTube. Every page is available in English, the home page and the MPAndroidChart page also in German under /de/.
 
 ## MPAndroidChart
 
@@ -20,6 +20,12 @@ MPAndroidChart is the chart library for Android: line, bar, pie, scatter, candle
 - [Burnd](https://philjay.github.io/hiit-site/): interval timer for iPhone with work, rest, sets and rounds, templates and a weekly streak. [App Store](https://apps.apple.com/app/id1515030728)
 - [Crazy Elephant](https://philjay.github.io/crazyelephant-site/): trick shot game for iPhone and iPad with 80 hand-made levels and a level editor. Free, no ads, no account. [App Store](https://apps.apple.com/app/id621333141)
 - [Expense Admin](https://philjay.github.io/expenseadmin-site/): expense tracker for iPhone with monthly overviews, budgets, statistics per category and iCloud sync. [App Store](https://apps.apple.com/app/id951309216)
+
+## Beyond Light
+
+- [Beyond Light](https://beyond-light.space/): a YouTube space channel started in December 2026, with awesome, captivating space facts in Shorts and full-length episodes about cosmic wonders and physics. Real-scale visuals and relatable explanations, hosted by Maya Solis, a fictional AI-generated host. [YouTube channel](https://www.youtube.com/@BeyondLightSpace)
+- [The Speed of Light Is Painfully Slow](https://youtu.be/v0NwgYcitkQ): Beyond Light episode on YouTube
+- [Why Time Slows Down](https://youtu.be/I6D-dQ3_jZs): Beyond Light episode on YouTube
 
 ## Optional
 
