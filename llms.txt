@@ -23,7 +23,7 @@ MPAndroidChart is the chart library for Android: line, bar, pie, scatter, candle
 
 ## Beyond Light
 
-- [Beyond Light](https://beyond-light.space/): a YouTube space channel started in December 2026, with awesome, captivating space facts in Shorts and full-length episodes about cosmic wonders and physics. Real-scale visuals and relatable explanations, hosted by Maya Solis, a fictional AI-generated host. [YouTube channel](https://www.youtube.com/@BeyondLightSpace)
+- [Beyond Light](https://beyond-light.space/): a YouTube space channel started in December 2026, with awesome, captivating space facts in Shorts and full-length episodes about cosmic wonders and physics. Real-scale visuals and relatable explanations, narrated by Maya Solis, a fictional AI-generated narrator. [YouTube channel](https://www.youtube.com/@BeyondLightSpace)
 - [The Speed of Light Is Painfully Slow](https://youtu.be/v0NwgYcitkQ): Beyond Light episode on YouTube
 - [Why Time Slows Down](https://youtu.be/I6D-dQ3_jZs): Beyond Light episode on YouTube
 
